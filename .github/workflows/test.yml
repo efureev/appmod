@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: 'go.mod'
-      - uses: golangci/golangci-lint-action@v9 # Action page: <https://github.com/golangci/golangci-lint-action>
+      - uses: golangci/golangci-lint-action@v10 # Action page: <https://github.com/golangci/golangci-lint-action>
         with: { version: v2.7 }
 
   build:
